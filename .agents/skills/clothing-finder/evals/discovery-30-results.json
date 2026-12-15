@@ -1,0 +1,285 @@
+{
+  "kind": "prospective nonblind text discovery diagnostic only",
+  "candidate": "1.4.0",
+  "frozen_commit": "e07e03156fe2466e41f0ea9155be8edfaef9c0b7",
+  "metric": "A returned search result names a commercial product of the supplied brand/category and main color (or compatible color family) plus at least one descriptive feature, with no explicit contradiction in that selected result. Missing details do not count as evidence. This measures a plausible lead only, not exact identity or image retrieval.",
+  "n": 30,
+  "discovery_hits": 30,
+  "rate": 1,
+  "initial_hits": 26,
+  "initial_rate": 0.8666666666666667,
+  "retries": 4,
+  "limitations": "Plausible lead presence, not identity accuracy; several sources are resale or category pages and many exact variants unresolved. No source-page/image verification or independent labels. Same-session nonblind manual review; test queries precommitted but not a sealed independent photo set. Search batches and output budgets differed, candidate used four extra queries, case mix differs; therefore no causal claim of skill improvement. All exposed families ineligible for future independent photo benchmark. The lead criteria permit unverified details and compatible color family. 100% does not mean exact matches.",
+  "rows": [
+    {
+      "id": "V01",
+      "query": "Mizuno grey mesh running shoes silver wave logo blue accents cushioned road running",
+      "lead": "Wave Serene Grey NimbusCloud/Blue Pace; logo details unverified",
+      "source": "https://emea.mizuno.com/eu/en-fr/wave-serene/J1GC245953.html",
+      "hit": true,
+      "initial_hit": false,
+      "retry_query": "Mizuno running shoes grey silver blue mesh road cushioned men's women's Wave"
+    },
+    {
+      "id": "V02",
+      "query": "Crocs lavender classic rubber clog ventilation holes heel strap",
+      "lead": "Classic Clog Lavender",
+      "source": "https://wildbounds.com/collections/crocs/products/classic-clog-lavender",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V03",
+      "query": "Camper red leather ballerina flat elastic strap round toe",
+      "lead": "Right Nina 21595-175 deep red; other red variants",
+      "source": "https://www.camper.com/en_ES/women/shoes/right/camper-right-21595-175",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V04",
+      "query": "Veja white leather low top black V side logo gum outsole",
+      "lead": "Campo white leather black accents; gum outsole and variant not established",
+      "source": "https://www.farfetch.com/uk/shopping/men/veja-campo-leather-low-top-sneakers-item-18298687.aspx",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V05",
+      "query": "Brooks navy running shoe white midsole pink accents women",
+      "lead": "Ghost 15 1203801B460 navy/pink; resale lead only",
+      "source": "https://www.ebay.com/itm/960067502207",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V06",
+      "query": "Ecco brown leather lace up spikeless golf shoe",
+      "lead": "Biom Hybrid brown leather spikeless; resale lead only",
+      "source": "https://poshmark.com/listing/ECCO-Biom-Hybrid-Golf-Shoes-Mens-EU-44-10105-Brown-Leather-Spikeless-Lace-Up-6aa1cded684147cba1d51002",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V07",
+      "query": "Teva black outdoor sandal three adjustable straps",
+      "lead": "Hurricane XLT3 Black; Tirra alternatives",
+      "source": "https://www.cribgochoutdoor.com/footwear-accessories/sandals/teva-hurricane-xlt3-sandal-mens-in-black__12290",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V08",
+      "query": "Keen beige hiking sandal closed protective toe bungee laces",
+      "lead": "Hyperport H2 Abbey Stone/Golden Cypress",
+      "source": "https://en.zalando.de/keen-outdoorsandalen-hyperport-h2-walking-sandals-abbey-stonegolden-cypress-ke542b028-c11.html",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V09",
+      "query": "Sorel black winter boot faux fur cuff waterproof rubber shell",
+      "lead": "Snow Angel 1869401 black; Joan of Arctic alternative",
+      "source": "https://www.sorelfootwear.be/ENBE/p/womens-snow-angel-winter-boot-1869401.html?dwvar_1869401_color=010",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V10",
+      "query": "Aigle dark green tall rubber wellington boot adjustable side strap",
+      "lead": "Parcours 2 Vario/ISO dark green; category-page lead only",
+      "source": "https://www.bushwear.co.uk/collections/wellington",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V11",
+      "query": "LL Bean red black buffalo plaid flannel button shirt men",
+      "lead": "Scotch Plaid Flannel 228061 red/black buffalo; resale lead only",
+      "source": "https://poshmark.com/listing/LL-Bean-Scotch-Plaid-Flannel-Shirt-Mens-XXL-Red-Black-Buffalo-Check-Traditional-6b14722f64399b61567cb6cd",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V12",
+      "query": "J Crew navy white striped rugby shirt white collar men",
+      "lead": "Oarsman Half-Zip Rugby BJ310 navy/white stripes; collar color unverified, alternatives",
+      "source": "https://poshmark.com/listing/JCrew-Oarsman-HalfZip-Rugby-Shirt-Mens-L-Striped-Navy-White-Elbow-Patch-BJ310-6b120b7b4941b5c8c721850e",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V13",
+      "query": "Lyle Scott mustard crew neck sweater embroidered golden eagle chest",
+      "lead": "Tartan Crew Neck Jumper Yellow; exact mustard tone and pattern unresolved",
+      "source": "https://www.secretsales.com/56c908669d0c5f-lyle-scott-lyle-scott-tartan-crew-neck-jumper-yellow-colour-yellow/",
+      "hit": true,
+      "initial_hit": false,
+      "retry_query": "Lyle Scott mustard yellow crew neck jumper eagle"
+    },
+    {
+      "id": "V14",
+      "query": "Scotch Soda beige linen drawstring shorts men",
+      "lead": "Fave Cotton Linen Greige 184345-030; drawstring unverified",
+      "source": "https://www.suitableshop.com/scotch-and-soda/trousers/scotch-and-soda-fave-short-cotton-linen-greige.html",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V15",
+      "query": "Abercrombie black wide leg pleated tailored trousers women",
+      "lead": "Wide Leg Tailored Trousers Black; pleats and exact cut not verified",
+      "source": "https://www.asos.com/abercrombie-fitch/abercrombie-fitch-wide-leg-tailored-trousers-in-black/prd/207345342",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V16",
+      "query": "Lee women light blue high waist wide leg jeans",
+      "lead": "Stella Wide Leg Budding Blue 112385906; exact wash unresolved",
+      "source": "https://eu.lee.com/es-es/shop/mujer/estilos/stella-high-rise-wide-leg/stella-wide-leg-jean-in-budding-blue-112385906.html",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V17",
+      "query": "Ganni leopard print midi dress puff sleeves",
+      "lead": "Leopard-print Organic Cotton Midi Dress; crepe and satin alternatives",
+      "source": "https://www.farfetch.com/uk/shopping/women/ganni-leopard-print-organic-cotton-midi-dress-item-22697034.aspx",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V18",
+      "query": "Reiss camel wool wrap coat belt women",
+      "lead": "Wool Blend Belted Blindseam Coat Camel; other lengths",
+      "source": "https://www.reiss.com/style/su020127/248626",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V19",
+      "query": "Rains olive green hooded raincoat snap front",
+      "lead": "Rains Jacket Green; olive shade and length unresolved",
+      "source": "https://rains.com/collections/hooded-rain-jackets-men/products/jacket-male?_fid=33b980c53&_pos=1&_ss=c&variant=50305654817008",
+      "hit": true,
+      "initial_hit": false,
+      "retry_query": "Rains jacket olive green hood snap buttons waterproof raincoat"
+    },
+    {
+      "id": "V20",
+      "query": "Napapijri red hooded pullover anorak kangaroo pocket flag logo",
+      "lead": "Rainforest Summer Bright Red; winter version also surfaced",
+      "source": "https://bronxclothing.co.uk/products/napapijri-rainforest-summer-jacket-19196",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V21",
+      "query": "Jack Wolfskin blue softshell jacket stand collar men",
+      "lead": "Ultrasonic Jacket Men Electric Blue; collar shape unverified",
+      "source": "https://www.naturzeit.com/jack-wolfskin-ultrasonic-jacket-men/5149",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V22",
+      "query": "Mammut orange hooded climbing jacket black chest zipper",
+      "lead": "Eiger Nordwand Advanced Hooded Jacket Orange; black zip color unverified",
+      "source": "https://www.zalando.ie/mammut-eiger-nordwand-advanced-hooded-jacket-men-windbreaker-orange-m7342f07r-h11.html",
+      "hit": true,
+      "initial_hit": false,
+      "retry_query": "Mammut orange hooded jacket chest zip climbing orange black zipper"
+    },
+    {
+      "id": "V23",
+      "query": "Osprey black daypack 26 litre front stretch pocket",
+      "lead": "Hikelite 26 Raven Black; Radial 26 also fits",
+      "source": "https://scandinavianoutdoor.com/osprey/gear/backpacks-and-bags/backpacks/hikelite-26-3512/?color=raven-black",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V24",
+      "query": "Cabaia pink backpack interchangeable front pocket",
+      "lead": "Adventurer Medium Kotor Pink; Bari and Scilla alternatives",
+      "source": "https://www.cabaia.com/products/backpack-adventurer-medium-kotor",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V25",
+      "query": "Tumi black nylon crossbody bag front zip pockets",
+      "lead": "Tyler Crossbody black/gunmetal; Persia alternative",
+      "source": "https://nmo-ui-to-product-v1-prod.neimanmarcuscloud.com/p/tumi-tyler-crossbody-bag-prod266780067?childItemId=NMHG7T1_&msid=4675021&navpath=cat000000_cat82040734_cat21150736_cat8670736&page=0&position=14",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V26",
+      "query": "Michael Kors beige monogram tote brown handles zip top",
+      "lead": "Jet Set Item EW TZ beige/brown; resale lead",
+      "source": "https://poshmark.com/listing/Michael-Kors-Jet-Set-Item-EW-TZ-Tote-Beige-Brown-6b051f30a1bf2084f4e617d8",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V27",
+      "query": "Seiko black dial stainless steel diver watch bracelet",
+      "lead": "Prospex Solar Diver SNE599P1 black steel; many possible",
+      "source": "https://www.seikoboutique.eu/de/en/prospex/10703-watch-diver-s-watch-solar-dial-black-sne599p1.html",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V28",
+      "query": "Kangol beige bucket hat embroidered kangaroo",
+      "lead": "Cord Bucket Beige; Salvaged Outdoor and Bermuda alternatives",
+      "source": "https://kangol.com/products/cord-bucket",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V29",
+      "query": "Falke dark grey ribbed wool socks",
+      "lead": "Striggings Rib dark grey wool; Airport alternatives",
+      "source": "https://www.merittabra.com/hosiery/falke-striggings-rib-socks-dark-grey",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    },
+    {
+      "id": "V30",
+      "query": "Etnies black suede skate shoe gum outsole",
+      "lead": "Joslin Black/Gum; Fader and Kingpin alternatives",
+      "source": "https://www.supereight.net/shop/etnies-josl1n-skate-shoes-black-gum/",
+      "hit": true,
+      "initial_hit": true,
+      "retry_query": null
+    }
+  ]
+}
