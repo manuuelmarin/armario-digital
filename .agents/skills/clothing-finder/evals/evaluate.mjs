@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 function auditManifest(rows) {
   if (!Array.isArray(rows)) throw Error("Manifest must be an array");
-  const expected={development:30,validation:20,test:20}, counts={development:0,validation:0,test:0};
+  const expected={development:50,test:30}, counts={development:0,test:0};
   const ids=new Set(),families=new Set(),variants=new Set(),hashes=new Set(),near=new Set();
   for (const row of rows) {
     if (!row || !Object.hasOwn(expected,row.split)) throw Error("Invalid split");
@@ -33,7 +33,7 @@ function scoreHoldout(rows,judgments) {
   const n=ids.size, records=[...ids].map(id=>({id,judged:byId.has(id),identity:byId.get(id)?.identity_correct===true,success:keys.every(k=>byId.get(id)?.[k]===true)}));
   const successes=records.filter(r=>r.success).length, identityCorrect=records.filter(r=>r.identity).length, p=successes/n, z=1.959963984540054;
   const center=(p+z*z/(2*n))/(1+z*z/n), half=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/(1+z*z/n);
-  return {successes,total:n,judged:byId.size,identityCorrect,accuracy:p,wilson95:[Math.max(0,center-half),Math.min(1,center+half)],meetsNumericThreshold:successes>=18,records};
+  return {successes,total:n,judged:byId.size,identityCorrect,accuracy:p,wilson95:[Math.max(0,center-half),Math.min(1,center+half)],meetsNumericThreshold:successes>=27,records};
 }
 const [manifestPath,judgmentsPath]=process.argv.slice(2);
 if(!manifestPath||!judgmentsPath) throw Error("Usage: node evaluate.mjs manifest.json judgments.json");
