@@ -1,0 +1,286 @@
+{
+  "version": "2.0.0",
+  "skill_commit": "11b45d4e4cecce9b8b3f933e7868e847fcd037b7",
+  "plan_commit": "a60ba898fc76cb39b17e7250d1ff0b5c80297dee",
+  "date": "2026-12-15",
+  "method": "20 newly frozen synthetic text descriptions; prior conversation reserved 20 but no fixed list or photo labels was recovered. Not blind photo test. One independent fast search request per case, medium result budget, no retry/reformulation, no replacements; same lead proxy as v1.8 with explicit primary color/category/brand compatibility and identifiable product, secondary details may remain unknown. Report exact identity/image as unmeasured. No tuning after results.",
+  "results": {
+    "total": 20,
+    "hits": 18,
+    "misses": 2,
+    "compatible_lead_rate": 0.9,
+    "exact_identity_rate": null,
+    "original_photo_rate": null,
+    "by_category": {
+      "top": {
+        "total": 4,
+        "hits": 3
+      },
+      "bottom": {
+        "total": 4,
+        "hits": 4
+      },
+      "outer": {
+        "total": 4,
+        "hits": 3
+      },
+      "shoe": {
+        "total": 4,
+        "hits": 4
+      },
+      "accessory": {
+        "total": 4,
+        "hits": 4
+      }
+    }
+  },
+  "limitations": [
+    "Manual discovery diagnostic from returned search excerpts, not a blinded photo test or independent scorer.",
+    "No real reserved test inputs were recoverable; synthetic queries frozen before retrieval.",
+    "Secondary features can be unverified; model and colorway not confirmed; links are candidate sources, not verified original image URLs.",
+    "All queries contain a brand; one includes a family name. Family disjointness and comparative gains are not established.",
+    "No retries, query reformulations, replacement cases, or post-test skill modifications."
+  ],
+  "cases": [
+    {
+      "id": "T01",
+      "category": "top",
+      "query": "Eton men's white dress shirt blue geometric contrast inside collar",
+      "compatible_lead": true,
+      "candidate": "Eton 100016062 White Geometric Effect Signature Twill",
+      "source": "https://www.harveysmenswear.co.uk/collections/all/products/eton-slim-fit-white-geometric-effect-signature-twill-shirt-100016062-00",
+      "note": "Compatible named shirt; contrast collar described.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T02",
+      "category": "top",
+      "query": "Sézane women's red knit cardigan pearl buttons crew neck",
+      "compatible_lead": true,
+      "candidate": "Sézane Gaspard red",
+      "source": "https://poshmark.com/listing/Szane-Gaspard-Red-Knit-Cardigan-Sweater-Pearl-Buttons-Size-L-Like-New-6b14951f2313937dbbce16d2",
+      "note": "Named resale candidate; neckline not independently verified.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T03",
+      "category": "top",
+      "query": "Stüssy men's black short sleeve t shirt small white chest logo large back print",
+      "compatible_lead": true,
+      "candidate": "Stüssy Basic 1904649-BLK",
+      "source": "https://www.consortium.co.uk/stussy-basic-t-shirt-black-1904649-blk.html",
+      "note": "Compatible black logo tee.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T04",
+      "category": "top",
+      "query": "Bimba y Lola camiseta mujer rayas verdes blancas manga larga",
+      "compatible_lead": false,
+      "candidate": null,
+      "source": "https://www.zalando.es/bimba-y-lola-camiseta-oversize-rayas-verde-azulado-camiseta-de-manga-larga-verde-azulado-b0e21d0g1-m11.html",
+      "note": "No sufficiently supported green-and-white stripe combination; candidate rejected.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T05",
+      "category": "bottom",
+      "query": "Wrangler men's dark blue straight leg jeans W stitching back pockets",
+      "compatible_lead": true,
+      "candidate": "Wrangler Retro 112375257",
+      "source": "https://www.cavenders.com/products/wrangler-retro-mens-dark-wash-slim-fit-straight-leg-jeans/112375257.html?color=426",
+      "note": "Dark wash straight-leg candidate; exact stitching not independently verified.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T06",
+      "category": "bottom",
+      "query": "& Other Stories women's grey wool blend pleated wide leg trousers",
+      "compatible_lead": true,
+      "candidate": "& Other Stories 1319026002",
+      "source": "https://www.stories.com/en-eu/product/wool-blend-tailored-trousers-dark-grey-1319026002/",
+      "note": "Compatible grey wool-blend trousers.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T07",
+      "category": "bottom",
+      "query": "Bershka falda vaquera larga azul abertura delantera",
+      "compatible_lead": true,
+      "candidate": "Bershka long denim skirt, retailer ID ZIR035GZG-001",
+      "source": "https://www.zalando.es/bershka-falda-vaquera-light-blue-denim-zir035gzg-001.html",
+      "note": "Retail listing plus editorial evidence https://www.elle.com/es/moda/compras-elle/a43057038/falda-larga-vaquera-abertura-bershka-tiktok-denim/ ; not manufacturer reference.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T08",
+      "category": "bottom",
+      "query": "Rag & Bone women's black high rise coated skinny jeans",
+      "compatible_lead": true,
+      "candidate": "Rag & Bone Nina Coated High Rise Skinny",
+      "source": "https://theoutnet.com/en-gr/products/rag-bone-nina-coated-high-rise-skinny-jeans-1",
+      "note": "Compatible coated skinny jeans.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T09",
+      "category": "outer",
+      "query": "Fjällräven men's brown waxed canvas jacket four front pockets",
+      "compatible_lead": true,
+      "candidate": "Fjällräven Raven 82422",
+      "source": "https://www.ebay.co.uk/itm/406719112808",
+      "note": "Named brown waxed canvas resale candidate; exact pocket count not independently verified.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T10",
+      "category": "outer",
+      "query": "Alpha Industries men's sage green flight bomber jacket orange lining sleeve zip",
+      "compatible_lead": true,
+      "candidate": "Alpha Industries MA-1 Heritage Sage Green",
+      "source": "https://www.hhv.de/en-GB/clothing/item/alpha-industries-ma-1-heritage-bomber-jacket-sage-green-1394932",
+      "note": "Compatible sage bomber; exact fit unresolved.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T11",
+      "category": "outer",
+      "query": "Save the Duck women's lilac hooded quilted puffer jacket",
+      "compatible_lead": false,
+      "candidate": null,
+      "source": "https://poshmark.com/listing/SAVE-THE-DUCK-Lilac-Hooded-Puffer-Jacket-size-2-medium-6ad2bed8adedd14f1797905c",
+      "note": "Adult resale listing compatible but no named model/manufacturer reference; named Rosy result was children's category, rejected.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T12",
+      "category": "outer",
+      "query": "Gloverall men's navy wool duffle coat wooden toggles hood",
+      "compatible_lead": true,
+      "candidate": "Gloverall Original Monty Navy",
+      "source": "https://www.gloverall.com/products/mens-original-monty-duffle-coat?_fid=6ce751d94&_pos=1&_ss=c&variant=58508685345152",
+      "note": "Compatible navy wool duffle with wood toggles.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T13",
+      "category": "shoe",
+      "query": "Loake men's dark brown leather penny loafers stitched apron toe",
+      "compatible_lead": true,
+      "candidate": "Loake Whitehall Dark Brown",
+      "source": "https://7mileshoes.com/mens-shoes/loafers/loake-whitehall/color-dark-brown/",
+      "note": "Compatible brown leather penny loafer.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T14",
+      "category": "shoe",
+      "query": "Axel Arigato white leather low top sneakers gold side lettering black heel",
+      "compatible_lead": true,
+      "candidate": "Axel Arigato Clean 90, 28624",
+      "source": "https://www.lyst.co.uk/shoes/axel-arigato-sneakers-20333/",
+      "note": "Aggregator candidate, white/black with gold lettering; provenance not verified.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T15",
+      "category": "shoe",
+      "query": "Moon Boot women's silver nylon snow boots white laces",
+      "compatible_lead": true,
+      "candidate": "Moon Boot Icon Low Nylon H003 Glacier Grey",
+      "source": "https://www.exisport.eu/module/asdata_product_list_export/export?id_product=106354#page=1",
+      "note": "Search excerpt names silver-grey nylon variant; white laces unverified. White-only variants not accepted.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T16",
+      "category": "shoe",
+      "query": "La Sportiva men's yellow black climbing shoes two velcro straps",
+      "compatible_lead": true,
+      "candidate": "La Sportiva Katana Yellow/Black",
+      "source": "https://www.bike24.com/p2744936.html",
+      "note": "Two opposite Velcro straps described.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T17",
+      "category": "accessory",
+      "query": "Loewe tan leather puzzle crossbody bag geometric panels",
+      "compatible_lead": true,
+      "candidate": "Loewe Small Puzzle Edge Tan A510P60X41-2530",
+      "source": "https://www.loewe.com/apc/en/women/bags/cross-body/small-puzzle-edge-bag-in-classic-calfskin/A510P60X41-2530.html",
+      "note": "Compatible official product; query already includes family name.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T18",
+      "category": "accessory",
+      "query": "Tissot men's blue dial stainless steel integrated bracelet quartz watch",
+      "compatible_lead": true,
+      "candidate": "Tissot PRX Quartz Blue T1374101104100",
+      "source": "https://www.odsjewellers.com/products/tissot-mens-prx-40mm-blue-dial-quartz-bracelet-watch-t1374101104100",
+      "note": "Compatible dial, bracelet and quartz movement; integrated design corroborated by another returned listing.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T19",
+      "category": "accessory",
+      "query": "Rimowa silver aluminum cabin suitcase vertical grooves four wheels",
+      "compatible_lead": true,
+      "candidate": "Rimowa Original Cabin Silver 92553004",
+      "source": "https://www.rimowa.com/ww/en/luggage/colour/silver/cabin/92553004.html",
+      "note": "Compatible official product; exact groove orientation not verified and one returned article conflicts; size/model variants remain possible.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    },
+    {
+      "id": "T20",
+      "category": "accessory",
+      "query": "Barts women's cream ribbed knit beanie faux fur pom pom",
+      "compatible_lead": true,
+      "candidate": "Barts Augusti Cream, style 4548",
+      "source": "https://www.saintbernard.com/products/barts-women-s-augusti-beanie?variant=31065781895222",
+      "note": "Cream rib knit and faux fur pom described.",
+      "exact_identity_verified": null,
+      "original_photo_verified": null,
+      "queries_executed": 1
+    }
+  ]
+}
