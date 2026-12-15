@@ -1,0 +1,179 @@
+{
+  "metric": "A returned search result names a commercial product of the supplied brand/category and main color (or compatible color family) plus at least one descriptive feature, with no explicit contradiction in that selected result. Missing details do not count as evidence. This measures a plausible lead only, not exact identity or image retrieval.",
+  "scope": "Diagnostic only. New descriptions, not sealed photographs or independent labels. No extra queries or changes to query after search. One fast search per case; six batches of five, medium result budget; all results scored, no substitution. Development replay also ten batches of five, medium. Within five-query batches shared output pool still possible. Similar means absolute gap <=5 pp, target both >=90%; do not lower or alter metric; no tuning on validation, if fails use fresh validation.",
+  "version": "1.5.0",
+  "validation": [
+    {
+      "id": "N01",
+      "query": "Diadora white green leather low top court sneaker perforated toe"
+    },
+    {
+      "id": "N02",
+      "query": "Desigual red floral embroidered denim jacket women"
+    },
+    {
+      "id": "N03",
+      "query": "Filson dark green wool jacket button front four pockets men"
+    },
+    {
+      "id": "N04",
+      "query": "Furla black leather top handle bag gold arch logo"
+    },
+    {
+      "id": "N05",
+      "query": "Selected Homme navy blue tapered pleated trousers men"
+    },
+    {
+      "id": "N06",
+      "query": "Karhu cream purple suede mesh running sneaker"
+    },
+    {
+      "id": "N07",
+      "query": "American Vintage pink oversized crew neck cotton sweatshirt women"
+    },
+    {
+      "id": "N08",
+      "query": "Belstaff black waxed cotton motorcycle jacket four pockets"
+    },
+    {
+      "id": "N09",
+      "query": "Coccinelle burgundy leather shoulder bag gold buckle"
+    },
+    {
+      "id": "N10",
+      "query": "AG Jeans dark blue straight leg five pocket jeans women"
+    },
+    {
+      "id": "N11",
+      "query": "Rieker black leather ankle boots side zip women"
+    },
+    {
+      "id": "N12",
+      "query": "Maison Kitsune white cotton t shirt small fox chest patch"
+    },
+    {
+      "id": "N13",
+      "query": "Schott NYC brown leather bomber jacket shearling collar"
+    },
+    {
+      "id": "N14",
+      "query": "Roka London yellow rectangular backpack front zip"
+    },
+    {
+      "id": "N15",
+      "query": "Citizens of Humanity cream high waist wide leg jeans women"
+    },
+    {
+      "id": "N16",
+      "query": "Sperry brown leather boat shoes white sole two eyelets"
+    },
+    {
+      "id": "N17",
+      "query": "Arket light grey wool crew neck sweater women"
+    },
+    {
+      "id": "N18",
+      "query": "Woolrich navy hooded parka fur trim men"
+    },
+    {
+      "id": "N19",
+      "query": "Fjallraven green waist pack front zip fox logo"
+    },
+    {
+      "id": "N20",
+      "query": "Nobody's Child black floral midi wrap dress short sleeves"
+    },
+    {
+      "id": "N21",
+      "query": "Autry white leather low top sneaker red heel panel"
+    },
+    {
+      "id": "N22",
+      "query": "BOSS light blue striped long sleeve business shirt men"
+    },
+    {
+      "id": "N23",
+      "query": "Norse Projects olive green hooded waterproof jacket men"
+    },
+    {
+      "id": "N24",
+      "query": "Sandqvist black rolltop backpack brown leather details"
+    },
+    {
+      "id": "N25",
+      "query": "Free People blue denim high waist flared jeans women"
+    },
+    {
+      "id": "N26",
+      "query": "Mephisto brown leather two strap cork sandals men"
+    },
+    {
+      "id": "N27",
+      "query": "Samsøe Samsøe cream ribbed knitted cardigan buttons women"
+    },
+    {
+      "id": "N28",
+      "query": "Stutterheim yellow hooded raincoat snap buttons"
+    },
+    {
+      "id": "N29",
+      "query": "Bric's olive green nylon travel duffel bag leather handles"
+    },
+    {
+      "id": "N30",
+      "query": "Whistles navy satin midi skirt women"
+    }
+  ],
+  "development_ids": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D20",
+    "D21",
+    "D22",
+    "D23",
+    "D24",
+    "D25",
+    "D26",
+    "D27",
+    "D28",
+    "D29",
+    "D30",
+    "D31",
+    "D32",
+    "D33",
+    "D34",
+    "D35",
+    "D36",
+    "D37",
+    "D38",
+    "D39",
+    "D40",
+    "D41",
+    "D42",
+    "D43",
+    "D44",
+    "D45",
+    "D46",
+    "D47",
+    "D48",
+    "D49",
+    "D50"
+  ]
+}
