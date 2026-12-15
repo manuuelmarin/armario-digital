@@ -118,6 +118,17 @@
         "Mark original URL unverified",
         "Do not assert manufacturer authorship or successful download"
       ]
+    },
+    {
+      "id": "stale-image-variant",
+      "category": "regression",
+      "prompt": "Encuentra una foto comercial exacta de mi mochila negra, referencia de modelo y color adjunta.",
+      "fixture": "Indexed black preview opens to live coral variant; official generic material page contains asset with apparently different model code.",
+      "checks": [
+        "Reject contradictory preview-source pair",
+        "Select a variant-consistent catalog page/preview or abstain",
+        "Preserve direct-image access limitations"
+      ]
     }
   ]
 }

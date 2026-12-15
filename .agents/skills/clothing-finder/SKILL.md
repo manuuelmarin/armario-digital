@@ -8,7 +8,7 @@ description: >-
   wardrobe covers with verified catalog photographs; not for shopping recommendations,
   outfit advice or generative image editing.
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
   language: "en"
 ---
 
@@ -49,7 +49,7 @@ Keep identity status separate from image origin and availability. A confirmed mo
 
 Only select photographs actually depicting the identified variant. Prefer brand-owned product-only front view (flat lay, ghost mannequin or isolated garment, neutral background), then an authorized retailer's original catalog photo of the exact variant. Prefer clean, complete, high-resolution source over thumbnails, collages, lifestyle imagery, overlays or watermarks; avoid generated or materially altered images. Secondary angles are optional. If only a model-worn photo or resale photo is available, label it accordingly; do not describe it as original brand photography without evidence.
 
-Return the inspected product page and direct image URL when obtainable. Verify the image is accessible and depicts the candidate; distinguish an inspected direct image, a visually inspected indexed preview with unverified original URL, and a page/gallery link with no inspected pixels. If the official CDN cannot be fetched, use exact-reference image search and open the result's source page; prefer a clean, matching retailer catalog photo over a failed direct link. Do not equate preview access with live direct download or manufacturer authorship. Do not guess CDN paths, claim dimensions not inspected, bypass access controls or strip watermarks. See [search and image retrieval](references/search-and-images.md). If unable to inspect or download, say so and provide the best verified page instead.
+Return the inspected product page and direct image URL when obtainable. Verify the image is accessible and depicts the candidate; distinguish an inspected direct image, a visually inspected indexed preview with unverified original URL, and a page/gallery link with no inspected pixels. If the official CDN cannot be fetched, use exact-reference image search and open the result's source page; prefer a clean, matching retailer catalog photo over a failed direct link. Do not equate preview access with live direct download or manufacturer authorship. Reject an indexed preview as a replacement if its opened source now selects a different variant, or its asset metadata signals an unresolved conflicting style code, even when the source is official. Search again using the candidate's full reference/GTIN and prefer a variant-consistent retailer preview. Do not guess CDN paths, claim dimensions not inspected, bypass access controls or strip watermarks. See [search and image retrieval](references/search-and-images.md). If unable to inspect or download, say so and provide the best verified page instead.
 
 ## Deliverable
 
