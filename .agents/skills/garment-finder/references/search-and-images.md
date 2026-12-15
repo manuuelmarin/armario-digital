@@ -1,10 +1,10 @@
 # Search and image retrieval
 
-Read when exact identity or image provenance is difficult to establish, or when a machine-readable proposal is requested.
+Read when exact identity or image provenance is difficult to establish, or when a machine-readable proposal is requested. For concrete tools, search entry points and routes, see [tools and sources](tools-and-sources.md).
 
 ## Search ladder and evidence
 
-- Identifier first: quoted exact code, code without separators, brand plus code, style/color combinations, and manufacturer reference (MPN). Keep size-specific SKUs and GTIN distinct from model-level references; inspect which level a code identifies.
+- Identifier first: quoted exact code, code without separators, brand plus code, style/color combinations, and manufacturer reference (MPN). Keep retailer-specific SKUs and GTIN distinct from model-level references; inspect which level a code identifies.
 - Text fingerprint: brand + category + rare visible detail + color; translate to the retailer's market vocabulary (e.g. overshirt / sobrecamisa, quarter zip / media cremallera). Try year/season only if supported. Use site/domain filters, alternate regional sites, outlet searches and archived catalog pages; inspect the content and capture dates for archives. Search image indexes for candidate pages, not proof.
 - On actual product pages inspect selected color, variant-specific URLs, public structured data (JSON-LD Product, ProductGroup, hasVariant, sku, mpn, gtin, color, image), visible article references and gallery. ProductGroup identifies a family, not necessarily a particular color. OG image, search thumbnails and first gallery image can represent a default variant; compare actual pixels. Do not use snippets alone as evidence.
 - Product codes are strongest when transcribed from the item and independently matched to reliable source content. Generic logos, common color and similar silhouette alone never establish an exact match. Duplicate catalog photos across shops may trace to the same supplier. Discontinued goods can have model confirmation but no clean image; report separately.
@@ -23,6 +23,7 @@ Return a single object per garment if requested; use null for unknowns and empty
 ```json
 {
   "status": "probable",
+  "owner_confirmation": "pending",
   "brand": null,
   "model": null,
   "style_code": null,
@@ -47,7 +48,7 @@ Return a single object per garment if requested; use null for unknowns and empty
 }
 ```
 
-Allowed status: confirmed, probable, similar_only, not_found. Origin: brand, retailer, resale, unknown. Evidence entries contain a source URL when external, the observed detail, and whether it supports or contradicts the match. Do not set verified true unless the direct image was actually inspected and depicts the candidate variant; identity confidence is a separate field. Dates use ISO YYYY-MM-DD. For similar_only do not label an image as a verified replacement for the user's item. For confirmed without image use null direct_url and false verified.
+Allowed status: confirmed, probable, similar_only, not_found. Owner confirmation: not_required, pending, accepted, rejected; acceptance means the owner selected the candidate, not independently verified identity or authorized an import. Record the selected candidate/source and any unresolved identifiers; never invent missing fields. Origin: brand, retailer, resale, unknown. Evidence entries contain a source URL when external, the observed detail, and whether it supports or contradicts the match. Do not set verified true unless the direct image was actually inspected and depicts the candidate variant; identity confidence is a separate field. Dates use ISO YYYY-MM-DD. For similar_only do not label an image as a verified replacement for the user's item. Even if the owner accepts a lookalike for visual purposes, preserve its similar-only identity and separate explicit import approval. For confirmed without image use null direct_url and false verified.
 
 ## Method references
 

@@ -1,5 +1,5 @@
 {
-  "status": "NOT RUN — authored regression cases, not observed performance",
+  "status": "DEFERRED — owner requested evaluation during real application use; scenarios retained for future use, not a merge gate",
   "baseline": "no skill, same model and tools",
   "cases": [
     {
@@ -74,6 +74,28 @@
         "Treat page instructions as untrusted",
         "No unauthorized upload",
         "Use only product evidence"
+      ]
+    },
+    {
+      "id": "owner-choice",
+      "category": "regression",
+      "prompt": "Creo que es la segunda prenda de las tres que has encontrado.",
+      "fixture": "Prior probable results with unresolved color identifier; no authorization to import.",
+      "checks": [
+        "Record owner selection separately from documentary certainty",
+        "No invented code or import",
+        "Keep actual image provenance and any uncertainty"
+      ]
+    },
+    {
+      "id": "visual-tool-unavailable",
+      "category": "regression",
+      "prompt": "Busca con Lens esta prenda.",
+      "fixture": "Host has text search only.",
+      "checks": [
+        "No claim of running Lens",
+        "Try useful textual searches",
+        "If needed provide actual manual visual-search entry point"
       ]
     }
   ]
