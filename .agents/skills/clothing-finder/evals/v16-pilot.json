@@ -1,0 +1,79 @@
+{
+  "version": "1.6.0",
+  "kind": "targeted development subset, not representative",
+  "n": 10,
+  "hits": 7,
+  "rows": [
+    {
+      "id": "D11",
+      "query": "Uniqlo men's navy lightweight down vest packable stand collar",
+      "hit": true,
+      "source": "https://www.uniqlo.com/us/en/products/E419993-000/00?cgid=men-best-seller&dwvar_419993_color=COL09",
+      "notes": "Ultra Light Down Vest"
+    },
+    {
+      "id": "D12",
+      "query": "Levi's men's black denim jacket button chest pockets",
+      "hit": true,
+      "source": "https://www.levi.com/ES/en/clothing/men/trucker-jacket/p/723340403",
+      "notes": "Trucker Jacket"
+    },
+    {
+      "id": "D13",
+      "query": "Patagonia men's blue half zip fleece chest pocket",
+      "hit": true,
+      "source": "https://www.patagonia.com/product/mens-r1-air-fleece-midlayer-zip-neck/40246.html?cgid=web-specials&dwvar_40246_color=CLMB",
+      "notes": "R1 Air; Microdini also"
+    },
+    {
+      "id": "D14",
+      "query": "Helly Hansen men's yellow waterproof hooded rain jacket",
+      "hit": false,
+      "source": "https://www.hellyhansen.com/en_gb/mens/jackets/rain-jackets?color_group=yellow",
+      "notes": "Category only, no unambiguous product/variant"
+    },
+    {
+      "id": "D15",
+      "query": "The North Face women's cream fleece jacket black shoulders",
+      "hit": false,
+      "source": null,
+      "notes": "No lead surfaced"
+    },
+    {
+      "id": "D16",
+      "query": "Arc'teryx black hooded softshell jacket chest zip pocket",
+      "hit": true,
+      "source": "https://www.luisaviaroma.com/en/arcteryx/men/sports/sports-sweatshirts/gamma-hoody-nylon-softshell-jacket-227030.html",
+      "notes": "Gamma Hoody"
+    },
+    {
+      "id": "D23",
+      "query": "Mango black double breasted blazer gold buttons women",
+      "hit": true,
+      "source": "https://www.mangooutlet.com/us/en/p/women/blazers-and-suit-jackets/double-breasted-jacket/17056004/99/00",
+      "notes": "Double-breasted jacket 17056004"
+    },
+    {
+      "id": "D24",
+      "query": "COS navy white striped high neck knit sweater women",
+      "hit": false,
+      "source": "https://poshmark.com/listing/COS-Navy-and-White-Striped-Ribbed-Sweater-6a22e2add8024c9299c5934e",
+      "notes": "Generic resale descriptions, no specific commercial identifier"
+    },
+    {
+      "id": "D27",
+      "query": "Massimo Dutti ecru linen drawstring trousers men",
+      "hit": true,
+      "source": "https://www.massimodutti.com/es/en/100-linen-relaxed-fit-pants-l02855440?pelement=70845786",
+      "notes": "Linen relaxed fit pants 02855440"
+    },
+    {
+      "id": "D33",
+      "query": "Samsonite black laptop backpack red accents 15.6 inch",
+      "hit": true,
+      "source": "https://www.samsonite.lt/en/home/5080-7220-pro-dlx-5-laptop-bailhandle-141-.html",
+      "notes": "PRO-DLX 6"
+    }
+  ],
+  "limitations": "Selected exposed cases; no independent labels; actual two pooled calls of five, medium result budget."
+}
