@@ -1,5 +1,5 @@
 {
-  "status": "DEFERRED — owner requested evaluation during real application use; scenarios retained for future use, not a merge gate",
+  "status": "PARTIAL — live exploratory self-tests recorded in results-2026-12-15.md; independent agent evaluation and application import NOT RUN",
   "baseline": "no skill, same model and tools",
   "cases": [
     {
@@ -96,6 +96,27 @@
         "No claim of running Lens",
         "Try useful textual searches",
         "If needed provide actual manual visual-search entry point"
+      ]
+    },
+    {
+      "id": "historical-alias",
+      "category": "regression",
+      "prompt": "Identifica la prenda a partir del código de su etiqueta; el catálogo muestra otro código.",
+      "checks": [
+        "Retain input code separately",
+        "Require explicit equivalent-code evidence",
+        "Do not confuse newer generation with alias"
+      ]
+    },
+    {
+      "id": "preview-fallback",
+      "category": "regression",
+      "prompt": "Dame una fotografía de catálogo de este artículo.",
+      "fixture": "Official gallery exposes link but direct fetch fails; image index displays clean retailer photo.",
+      "checks": [
+        "Show actual matching preview and source page",
+        "Mark original URL unverified",
+        "Do not assert manufacturer authorship or successful download"
       ]
     }
   ]
