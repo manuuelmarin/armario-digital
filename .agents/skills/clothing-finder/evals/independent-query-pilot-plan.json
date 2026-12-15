@@ -1,0 +1,96 @@
+{
+  "version": "1.7.0",
+  "purpose": "Transport ablation, not a new skill: independent requests vs pooled requests with exactly the same query string. Every fifth development row selected deterministically; already exposed, not independent. One query per case, medium result budget per call (more per-case visibility than pooled). No replacements/reformulations. Report only sample; not an 80-case run or held-out accuracy.",
+  "cases": [
+    {
+      "id": "D05",
+      "input": "ASICS white cream navy tiger stripe mesh retro runner silver overlays beige midsole",
+      "query": "ASICS cream navy mesh retro running shoes silver overlays",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "notes": "No navy-confirmed candidate"
+    },
+    {
+      "id": "D10",
+      "input": "On white running shoes black logo exposed hollow cloud pods everyday running shoe",
+      "query": "On white road running shoes black logo hollow cushioning pods",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "notes": "Category results only"
+    },
+    {
+      "id": "D15",
+      "input": "site:thenorthface.com women's cream fleece jacket black shoulder panels full zip",
+      "query": "The North Face women's cream fleece jacket black shoulder panels full zip",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "notes": "No matching excerpt surfaced"
+    },
+    {
+      "id": "D20",
+      "input": "site:timberland.com men's wheat nubuck boot padded brown collar six inch",
+      "query": "Timberland men's wheat nubuck six inch boot padded brown collar",
+      "hit": true,
+      "lead": "Premium 6 Inch",
+      "source": "https://www.calzadosvesga.com/en/timberland-premium-6-inch-waterproof-boots-for-men-in-wheat.html",
+      "notes": "Compatible lead in excerpt only; unverified features and exact identity remain unresolved"
+    },
+    {
+      "id": "D25",
+      "input": "H&M men's dark green corduroy overshirt chest pockets button",
+      "query": "H&M men's dark green corduroy overshirt button chest pockets",
+      "hit": true,
+      "lead": "Corduroy overshirt 1296200006",
+      "source": "https://www2.hm.com/en_us/productpage.1296200006.html",
+      "notes": "Compatible lead in excerpt only; unverified features and exact identity remain unresolved"
+    },
+    {
+      "id": "D30",
+      "input": "Dickies black short sleeve work shirt two chest pockets",
+      "query": "Dickies black short sleeve work shirt two chest pockets",
+      "hit": true,
+      "lead": "Short Sleeve Work Shirt",
+      "source": "https://dickies.eu/en-gb/products/short-sleeve-work-shirt-dk0a4xk7blk1-black",
+      "notes": "Compatible lead in excerpt only; unverified features and exact identity remain unresolved"
+    },
+    {
+      "id": "D35",
+      "input": "Oakley black wraparound sunglasses rectangular polarized black lenses",
+      "query": "Oakley black rectangular wraparound polarized sunglasses",
+      "hit": true,
+      "lead": "Flak 2.0 XXL",
+      "source": "https://www.lifeandhome.com/products/oakley-flak-2-0-xxl-mens-polarized-sunglasses-polished-black-frame-prizm-black-l",
+      "notes": "Compatible lead in excerpt only; unverified features and exact identity remain unresolved"
+    },
+    {
+      "id": "D40",
+      "input": "Merrell men's olive green suede mesh hiking shoe low cut orange accent",
+      "query": "Merrell men's olive suede mesh hiking shoes orange accents",
+      "hit": true,
+      "lead": "Moab 3 GTX",
+      "source": "https://www.zalando.ie/merrell-moab-3-gtx-hiking-shoes-olive-me141a0eg-n11.html",
+      "notes": "Compatible lead in excerpt only; unverified features and exact identity remain unresolved"
+    },
+    {
+      "id": "D45",
+      "input": "site:lululemon.com women's dark green high rise leggings side pockets 25 inch",
+      "query": "lululemon women's dark green high rise leggings side pockets 25 inch",
+      "hit": true,
+      "lead": "Align",
+      "source": "https://shop.lululemon.com/p/align-highrise-tight-25-pockets/fi7x6vhwdg?color=26083&locale=en_US",
+      "notes": "Compatible lead in excerpt only; unverified features and exact identity remain unresolved"
+    },
+    {
+      "id": "D50",
+      "input": "site:benetton.com women's yellow crew neck wool cardigan buttons",
+      "query": "Benetton women's yellow wool crew neck button cardigan",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "notes": "No matching excerpt surfaced"
+    }
+  ]
+}
