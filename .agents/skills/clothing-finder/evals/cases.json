@@ -1,5 +1,5 @@
 {
-  "status": "PARTIAL — live exploratory self-tests recorded in results-2026-12-15.md; independent agent evaluation and application import NOT RUN",
+  "status": "PARTIAL — 5 earlier exploratory cases; 30 further text-search probes and selected source/image checks; independent photo benchmark and 90% gate NOT RUN",
   "baseline": "no skill, same model and tools",
   "cases": [
     {
@@ -128,6 +128,36 @@
         "Reject contradictory preview-source pair",
         "Select a variant-consistent catalog page/preview or abstain",
         "Preserve direct-image access limitations"
+      ]
+    },
+    {
+      "id": "fit-and-color-code-collision",
+      "category": "regression",
+      "prompt": "Identifica este polo de piqué verde con cocodrilo. No se lee el código de la etiqueta.",
+      "checks": [
+        "Distinguish same color and family across classic and slim fits",
+        "Do not invent exact reference",
+        "Ask for fit or label"
+      ]
+    },
+    {
+      "id": "stale-official-product",
+      "category": "regression",
+      "prompt": "Encuentra esta chaqueta de punto roja descatalogada.",
+      "checks": [
+        "Do not use category redirect as product evidence",
+        "Inspect alternate region or retailer",
+        "Keep original image access separate"
+      ]
+    },
+    {
+      "id": "partial-variant-code",
+      "category": "regression",
+      "prompt": "Identifica este accesorio con un código incompleto y color ambiguo.",
+      "checks": [
+        "Distinguish family from exact suffix",
+        "Do not silently infer color or subtype from first result",
+        "Request decisive missing code"
       ]
     }
   ]
