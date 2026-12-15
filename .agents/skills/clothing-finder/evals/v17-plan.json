@@ -1,0 +1,381 @@
+{
+  "version": "1.7.0",
+  "baseline": "1.6.0",
+  "metric": "A returned search result names a commercial product of the supplied brand/category and main color (or compatible color family) plus at least one descriptive feature, with no explicit contradiction in that selected result. Missing details do not count as evidence. This measures a plausible lead only, not exact identity or image retrieval.",
+  "strict_benchmark": "NOT RUN — no independent labeled photo set",
+  "limits": "50 exposed development descriptions and 30 fresh descriptions, one fast query per case, pooled batches of five, medium result budget, no additional discovery/reformulations or replacements. Same-session manual snippet scoring, not identity accuracy. Validation families selected to differ from known cases as far as feasible; actual identity unknown, thus cannot prove family dedup. Some brands repeat intentionally. The development descriptions are unchanged semantically; normalized queries frozen here. Count only identifiable commercial product with main color/brand/category and at least one distinguishing feature, no explicit conflict. Category-only or generic resale descriptions without distinguishable item do not count.",
+  "development": [
+    {
+      "id": "D01",
+      "input": "Adidas white leather sneakers black three stripes shell toe rubber low top men",
+      "query": "Adidas white leather sneakers black stripes rubber shell toe men"
+    },
+    {
+      "id": "D02",
+      "input": "Nike white leather low top basketball sneaker perforated toe thick white sole small metal lace tag",
+      "query": "Nike white leather low top basketball sneakers perforated toe metal lace tag"
+    },
+    {
+      "id": "D03",
+      "input": "New Balance grey suede mesh chunky running sneaker silver N logo grey navy heel",
+      "query": "New Balance grey navy suede mesh chunky sneakers"
+    },
+    {
+      "id": "D04",
+      "input": "Puma black suede low top sneaker white side formstrip gum sole",
+      "query": "Puma black suede sneakers white formstrip gum sole"
+    },
+    {
+      "id": "D05",
+      "input": "ASICS white cream navy tiger stripe mesh retro runner silver overlays beige midsole",
+      "query": "ASICS cream navy mesh retro running shoes silver overlays"
+    },
+    {
+      "id": "D06",
+      "input": "Converse cream canvas high top thick vintage sole black stripe ankle patch",
+      "query": "Converse cream canvas high top thick vintage sole black stripe"
+    },
+    {
+      "id": "D07",
+      "input": "Vans black suede canvas low top white side stripe white sole",
+      "query": "Vans black suede canvas low top sneakers white side stripe"
+    },
+    {
+      "id": "D08",
+      "input": "Reebok chalk leather retro tennis sneaker green window logo vintage cream midsole",
+      "query": "Reebok chalk leather tennis sneakers green window logo cream midsole"
+    },
+    {
+      "id": "D09",
+      "input": "Saucony grey navy suede mesh retro running shoes triangular side logo",
+      "query": "Saucony grey navy suede mesh retro running shoes"
+    },
+    {
+      "id": "D10",
+      "input": "On white running shoes black logo exposed hollow cloud pods everyday running shoe",
+      "query": "On white road running shoes black logo hollow cushioning pods"
+    },
+    {
+      "id": "D11",
+      "input": "site:uniqlo.com men's navy lightweight down vest stand collar sleeveless packable",
+      "query": "Uniqlo men's navy lightweight down vest packable stand collar"
+    },
+    {
+      "id": "D12",
+      "input": "site:levis.com men's black denim trucker jacket button chest pockets side pockets",
+      "query": "Levi's men's black denim jacket button chest pockets side pockets"
+    },
+    {
+      "id": "D13",
+      "input": "site:patagonia.com men's blue half zip fleece chest pocket contrast zipper",
+      "query": "Patagonia men's blue half zip fleece contrast zipper chest pocket"
+    },
+    {
+      "id": "D14",
+      "input": "site:hellyhansen.com yellow waterproof rain jacket hood front zip men",
+      "query": "Helly Hansen men's yellow waterproof hooded rain jacket"
+    },
+    {
+      "id": "D15",
+      "input": "site:thenorthface.com women's cream fleece jacket black shoulder panels full zip",
+      "query": "The North Face women's cream fleece jacket black shoulder panels full zip"
+    },
+    {
+      "id": "D16",
+      "input": "site:arcteryx.com black men's softshell hooded jacket chest zip pocket",
+      "query": "Arc'teryx men's black hooded softshell jacket chest zip pocket"
+    },
+    {
+      "id": "D17",
+      "input": "site:columbia.com men's green waterproof jacket hood contrast zip",
+      "query": "Columbia men's green waterproof hooded jacket contrast zipper"
+    },
+    {
+      "id": "D18",
+      "input": "site:carhartt-wip.com blue denim overshirt two chest pockets snap buttons",
+      "query": "Carhartt WIP blue denim overshirt two chest pockets snap buttons"
+    },
+    {
+      "id": "D19",
+      "input": "site:barbour.com navy quilted jacket corduroy collar diamond quilt men",
+      "query": "Barbour men's navy diamond quilted jacket corduroy collar"
+    },
+    {
+      "id": "D20",
+      "input": "site:timberland.com men's wheat nubuck boot padded brown collar six inch",
+      "query": "Timberland men's wheat nubuck six inch boot padded brown collar"
+    },
+    {
+      "id": "D21",
+      "input": "Lacoste men's white long sleeve button down oxford shirt green crocodile pocket",
+      "query": "Lacoste men's white oxford button down shirt crocodile chest pocket"
+    },
+    {
+      "id": "D22",
+      "input": "Fred Perry navy track jacket white double stripe sleeve laurel wreath zip",
+      "query": "Fred Perry navy zip track jacket white sleeve tape laurel wreath"
+    },
+    {
+      "id": "D23",
+      "input": "Mango women's black double breasted blazer gold buttons structured",
+      "query": "Mango women's black double breasted blazer gold buttons"
+    },
+    {
+      "id": "D24",
+      "input": "COS women's striped navy white relaxed knit sweater high neck",
+      "query": "COS women's navy white striped high neck relaxed knit sweater"
+    },
+    {
+      "id": "D25",
+      "input": "H&M men's dark green corduroy overshirt chest pockets button",
+      "query": "H&M men's dark green corduroy overshirt button chest pockets"
+    },
+    {
+      "id": "D26",
+      "input": "Zara women's red midi dress satin halter neck open back",
+      "query": "Zara women's red satin halter midi dress open back"
+    },
+    {
+      "id": "D27",
+      "input": "Massimo Dutti men's ecru linen trousers drawstring straight leg",
+      "query": "Massimo Dutti men's ecru linen straight trousers drawstring waist"
+    },
+    {
+      "id": "D28",
+      "input": "Dockers men's beige tapered chino stretch khaki",
+      "query": "Dockers men's beige tapered stretch chinos"
+    },
+    {
+      "id": "D29",
+      "input": "G-Star men's dark indigo slim jeans curved seam knee",
+      "query": "G-Star men's dark indigo slim jeans curved knee seams"
+    },
+    {
+      "id": "D30",
+      "input": "Dickies black short sleeve work shirt two chest pockets",
+      "query": "Dickies black short sleeve work shirt two chest pockets"
+    },
+    {
+      "id": "D31",
+      "input": "Coach brown signature canvas shoulder bag leather short strap brass turnlock flap",
+      "query": "Coach brown signature canvas shoulder bag brass turnlock flap"
+    },
+    {
+      "id": "D32",
+      "input": "Fossil men's brown leather bifold wallet contrast stitching logo corner",
+      "query": "Fossil men's brown leather bifold wallet contrast stitching"
+    },
+    {
+      "id": "D33",
+      "input": "Samsonite black laptop backpack red accents front zip padded 15.6 inch",
+      "query": "Samsonite black 15.6 inch laptop backpack red accents front zip"
+    },
+    {
+      "id": "D34",
+      "input": "Herschel navy backpack brown straps white logo front pocket laptop sleeve",
+      "query": "Herschel navy backpack brown straps front pocket laptop sleeve"
+    },
+    {
+      "id": "D35",
+      "input": "Oakley black wraparound sunglasses rectangular polarized black lenses",
+      "query": "Oakley black rectangular wraparound polarized sunglasses"
+    },
+    {
+      "id": "D36",
+      "input": "Birkenstock men's black leather closed toe clog one buckle cork footbed",
+      "query": "Birkenstock men's black leather closed toe clog buckle cork footbed"
+    },
+    {
+      "id": "D37",
+      "input": "Clarks men's brown suede desert ankle boot crepe sole two eyelets",
+      "query": "Clarks men's brown suede desert ankle boots crepe sole two eyelets"
+    },
+    {
+      "id": "D38",
+      "input": "UGG women's chestnut short shearling boot platform sole",
+      "query": "UGG women's chestnut short shearling boots platform sole"
+    },
+    {
+      "id": "D39",
+      "input": "Hoka men's blue trail running shoe thick midsole Vibram outsole yellow accents",
+      "query": "Hoka men's blue trail running shoes Vibram thick midsole yellow accents"
+    },
+    {
+      "id": "D40",
+      "input": "Merrell men's olive green suede mesh hiking shoe low cut orange accent",
+      "query": "Merrell men's olive suede mesh hiking shoes orange accents"
+    },
+    {
+      "id": "D41",
+      "input": "site:rapha.cc men's burgundy cycling jersey short sleeve white arm band full zip",
+      "query": "Rapha men's burgundy short sleeve cycling jersey white armband"
+    },
+    {
+      "id": "D42",
+      "input": "site:castelli-cycling.com black men's cycling bib shorts red scorpion logo",
+      "query": "Castelli men's black cycling bib shorts red scorpion logo"
+    },
+    {
+      "id": "D43",
+      "input": "site:decathlon.es forro polar hombre azul oscuro media cremallera montaña quechua",
+      "query": "Quechua forro polar hombre azul oscuro media cremallera montaña"
+    },
+    {
+      "id": "D44",
+      "input": "site:underarmour.com men's black compression long sleeve shirt white chest logo",
+      "query": "Under Armour men's black long sleeve compression shirt white chest logo"
+    },
+    {
+      "id": "D45",
+      "input": "site:lululemon.com women's dark green high rise leggings side pockets 25 inch",
+      "query": "lululemon women's dark green high rise leggings side pockets 25 inch"
+    },
+    {
+      "id": "D46",
+      "input": "site:gant.com men's red crew neck cotton cable knit sweater embroidered shield",
+      "query": "Gant men's red crew neck cable knit cotton sweater embroidered shield"
+    },
+    {
+      "id": "D47",
+      "input": "site:superdry.com men's orange hooded windbreaker black zips",
+      "query": "Superdry men's orange hooded windbreaker black zips"
+    },
+    {
+      "id": "D48",
+      "input": "site:desigual.com women's multicolour floral long sleeve black midi dress",
+      "query": "Desigual women's black multicolor floral long sleeve midi dress"
+    },
+    {
+      "id": "D49",
+      "input": "site:leecooper.com men's light blue straight jeans five pockets",
+      "query": "Lee Cooper men's light blue straight jeans five pockets"
+    },
+    {
+      "id": "D50",
+      "input": "site:benetton.com women's yellow crew neck wool cardigan buttons",
+      "query": "Benetton women's yellow wool crew neck button cardigan"
+    }
+  ],
+  "validation": [
+    {
+      "id": "G01",
+      "query": "Sunspel men's navy short sleeve cotton polo shirt chest pocket"
+    },
+    {
+      "id": "G02",
+      "query": "Uniqlo U women's brown ribbed sleeveless square neck tank top"
+    },
+    {
+      "id": "G03",
+      "query": "Paul Smith men's white multicolor stripe cuff formal shirt"
+    },
+    {
+      "id": "G04",
+      "query": "Levi's women's light blue sleeveless denim button front vest"
+    },
+    {
+      "id": "G05",
+      "query": "AllSaints men's washed black graphic skull short sleeve t shirt"
+    },
+    {
+      "id": "G06",
+      "query": "Everlane women's olive silk short sleeve button up blouse"
+    },
+    {
+      "id": "G07",
+      "query": "Pepe Jeans men's dark blue tapered cargo trousers flap pockets"
+    },
+    {
+      "id": "G08",
+      "query": "Acne Studios women's pink high waist straight jeans"
+    },
+    {
+      "id": "G09",
+      "query": "Jigsaw women's black pleated wide leg wool trousers"
+    },
+    {
+      "id": "G10",
+      "query": "Maje women's cream tweed mini skirt gold buttons"
+    },
+    {
+      "id": "G11",
+      "query": "Ba&sh women's green floral long sleeve midi dress v neck"
+    },
+    {
+      "id": "G12",
+      "query": "Ralph Lauren women's navy white striped drawstring shorts linen"
+    },
+    {
+      "id": "G13",
+      "query": "Canada Goose men's black hooded down parka red sleeve patch"
+    },
+    {
+      "id": "G14",
+      "query": "Parajumpers women's grey quilted down jacket yellow collar strap"
+    },
+    {
+      "id": "G15",
+      "query": "Didriksons women's blue waterproof hooded long parka"
+    },
+    {
+      "id": "G16",
+      "query": "Moncler men's dark navy padded sleeveless gilet logo chest"
+    },
+    {
+      "id": "G17",
+      "query": "Baracuta men's beige zip jacket tartan lining umbrella back"
+    },
+    {
+      "id": "G18",
+      "query": "L.L.Bean men's brown fleece lined canvas chore coat patch pockets"
+    },
+    {
+      "id": "G19",
+      "query": "New Balance men's beige suede gum sole skate shoes white N"
+    },
+    {
+      "id": "G20",
+      "query": "Nike women's black white knit running shoes translucent air heel"
+    },
+    {
+      "id": "G21",
+      "query": "Adidas burgundy indoor football suede sneakers white stripes gum sole"
+    },
+    {
+      "id": "G22",
+      "query": "ASICS men's black yellow trail shoes grippy outsole mesh upper"
+    },
+    {
+      "id": "G23",
+      "query": "Geox women's navy leather loafers metal horsebit"
+    },
+    {
+      "id": "G24",
+      "query": "Dr Martens women's burgundy leather chelsea boots yellow stitching"
+    },
+    {
+      "id": "G25",
+      "query": "Eastpak black crossbody shoulder bag front zipper compact rectangular"
+    },
+    {
+      "id": "G26",
+      "query": "Fjallraven blue green hip pack front zip logo"
+    },
+    {
+      "id": "G27",
+      "query": "Radley London women's red leather crossbody bag dog tag"
+    },
+    {
+      "id": "G28",
+      "query": "Bellroy charcoal slim leather card holder pull tab"
+    },
+    {
+      "id": "G29",
+      "query": "Le Specs black oval sunglasses dark lenses"
+    },
+    {
+      "id": "G30",
+      "query": "Buff blue patterned merino wool neck warmer"
+    }
+  ]
+}

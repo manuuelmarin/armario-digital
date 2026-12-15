@@ -1,0 +1,107 @@
+{
+  "version": "2.0.0",
+  "skill_commit": "11b45d4e4cecce9b8b3f933e7868e847fcd037b7",
+  "scope": "20 newly frozen synthetic text descriptions; prior conversation reserved 20 but no fixed list or photo labels was recovered. Not blind photo test. One independent fast search request per case, medium result budget, no retry/reformulation, no replacements; same lead proxy as v1.8 with explicit primary color/category/brand compatibility and identifiable product, secondary details may remain unknown. Report exact identity/image as unmeasured. No tuning after results.",
+  "cases": [
+    {
+      "id": "T01",
+      "category": "top",
+      "query": "Eton men's white dress shirt blue geometric contrast inside collar"
+    },
+    {
+      "id": "T02",
+      "category": "top",
+      "query": "Sézane women's red knit cardigan pearl buttons crew neck"
+    },
+    {
+      "id": "T03",
+      "category": "top",
+      "query": "Stüssy men's black short sleeve t shirt small white chest logo large back print"
+    },
+    {
+      "id": "T04",
+      "category": "top",
+      "query": "Bimba y Lola camiseta mujer rayas verdes blancas manga larga"
+    },
+    {
+      "id": "T05",
+      "category": "bottom",
+      "query": "Wrangler men's dark blue straight leg jeans W stitching back pockets"
+    },
+    {
+      "id": "T06",
+      "category": "bottom",
+      "query": "& Other Stories women's grey wool blend pleated wide leg trousers"
+    },
+    {
+      "id": "T07",
+      "category": "bottom",
+      "query": "Bershka falda vaquera larga azul abertura delantera"
+    },
+    {
+      "id": "T08",
+      "category": "bottom",
+      "query": "Rag & Bone women's black high rise coated skinny jeans"
+    },
+    {
+      "id": "T09",
+      "category": "outer",
+      "query": "Fjällräven men's brown waxed canvas jacket four front pockets"
+    },
+    {
+      "id": "T10",
+      "category": "outer",
+      "query": "Alpha Industries men's sage green flight bomber jacket orange lining sleeve zip"
+    },
+    {
+      "id": "T11",
+      "category": "outer",
+      "query": "Save the Duck women's lilac hooded quilted puffer jacket"
+    },
+    {
+      "id": "T12",
+      "category": "outer",
+      "query": "Gloverall men's navy wool duffle coat wooden toggles hood"
+    },
+    {
+      "id": "T13",
+      "category": "shoe",
+      "query": "Loake men's dark brown leather penny loafers stitched apron toe"
+    },
+    {
+      "id": "T14",
+      "category": "shoe",
+      "query": "Axel Arigato white leather low top sneakers gold side lettering black heel"
+    },
+    {
+      "id": "T15",
+      "category": "shoe",
+      "query": "Moon Boot women's silver nylon snow boots white laces"
+    },
+    {
+      "id": "T16",
+      "category": "shoe",
+      "query": "La Sportiva men's yellow black climbing shoes two velcro straps"
+    },
+    {
+      "id": "T17",
+      "category": "accessory",
+      "query": "Loewe tan leather puzzle crossbody bag geometric panels"
+    },
+    {
+      "id": "T18",
+      "category": "accessory",
+      "query": "Tissot men's blue dial stainless steel integrated bracelet quartz watch"
+    },
+    {
+      "id": "T19",
+      "category": "accessory",
+      "query": "Rimowa silver aluminum cabin suitcase vertical grooves four wheels"
+    },
+    {
+      "id": "T20",
+      "category": "accessory",
+      "query": "Barts women's cream ribbed knit beanie faux fur pom pom"
+    }
+  ]
+}

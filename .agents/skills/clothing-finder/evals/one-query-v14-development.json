@@ -1,0 +1,410 @@
+{
+  "version": "1.4.0",
+  "commit": "458fc0d006186d68f93d6b29f8b93b65919e0620",
+  "metric": "A returned search result names a commercial product of the supplied brand/category and main color (or compatible color family) plus at least one descriptive feature, with no explicit contradiction in that selected result. Missing details do not count as evidence. This measures a plausible lead only, not exact identity or image retrieval.",
+  "execution": "Actual fast web queries, 5 batches of 10, first two long and remaining medium result budgets; exact earlier development queries, one query per case, no retries. Same-session nonblind manual snippet review, not exact identity or image benchmark.",
+  "n": 50,
+  "hits": 27,
+  "rows": [
+    {
+      "id": "D01",
+      "query": "Adidas white leather sneakers black three stripes shell toe rubber low top men",
+      "hit": true,
+      "lead": "Superstar 82",
+      "source": "https://www.endource.com/product/adidas-superstar-82-leather-low-top-trainers/Zo2UdXe-lAABdCMg",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D02",
+      "query": "Nike white leather low top basketball sneaker perforated toe thick white sole small metal lace tag",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D03",
+      "query": "New Balance grey suede mesh chunky running sneaker silver N logo grey navy heel",
+      "hit": true,
+      "lead": "9060 Navy Castlerock",
+      "source": "https://www.theatticstreetwear.com/products/new-balance-9060-navy-castlerock?variant=60970238214474",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D04",
+      "query": "Puma black suede low top sneaker white side formstrip gum sole",
+      "hit": true,
+      "lead": "Park Lifestyle Easy Suede",
+      "source": "https://eu.puma.com/se/en/pd/park-lifestyle-easy-suede-sneakers-unisex/400707?swatch=14",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D05",
+      "query": "ASICS white cream navy tiger stripe mesh retro runner silver overlays beige midsole",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D06",
+      "query": "Converse cream canvas high top thick vintage sole black stripe ankle patch",
+      "hit": true,
+      "lead": "Chuck 70 Plus beige",
+      "source": "https://www.zalando.co.uk/converse-high-top-trainers-beige-co412n025-b11.html",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D07",
+      "query": "Vans black suede canvas low top white side stripe white sole",
+      "hit": true,
+      "lead": "Old Skool",
+      "source": "https://www.asos.com/vans/vans-old-skool-trainers-in-black-suede-with-white-side-stripe/prd/205048904",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D08",
+      "query": "Reebok chalk leather retro tennis sneaker green window logo vintage cream midsole",
+      "hit": true,
+      "lead": "Club C 85 Vintage",
+      "source": "https://www.reebok.eu/en-es/products/club-c-85-vintage-unisex-sneaker-100007794-1065",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D09",
+      "query": "Saucony grey navy suede mesh retro running shoes triangular side logo",
+      "hit": true,
+      "lead": "Shadow 5000",
+      "source": "https://www.evolveclothing.com/en/Saucony-Mens-Shadow-5000-Trainers---NavyGrey/m-27801.aspx",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D10",
+      "query": "On white running shoes black logo exposed hollow cloud pods everyday running shoe",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D11",
+      "query": "site:uniqlo.com men's navy lightweight down vest stand collar sleeveless packable",
+      "hit": true,
+      "lead": "Ultra Light Down Vest",
+      "source": "https://www.uniqlo.com/us/en/products/E419993-000/00?cgid=men-best-seller&dwvar_419993_color=COL09",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D12",
+      "query": "site:levis.com men's black denim trucker jacket button chest pockets side pockets",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D13",
+      "query": "site:patagonia.com men's blue half zip fleece chest pocket contrast zipper",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D14",
+      "query": "site:hellyhansen.com yellow waterproof rain jacket hood front zip men",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D15",
+      "query": "site:thenorthface.com women's cream fleece jacket black shoulder panels full zip",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D16",
+      "query": "site:arcteryx.com black men's softshell hooded jacket chest zip pocket",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D17",
+      "query": "site:columbia.com men's green waterproof jacket hood contrast zip",
+      "hit": true,
+      "lead": "Watertight II",
+      "source": "https://www.columbia.com/p/mens-watertight-ii-rain-jacket-1533891.html?color=369&size=S",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D18",
+      "query": "site:carhartt-wip.com blue denim overshirt two chest pockets snap buttons",
+      "hit": true,
+      "lead": "Louis Shirt Jac, snap detail unverified",
+      "source": "https://www.carhartt-wip.com/en-es/p/w-louis-shirt-jac-blue-rinsed-942",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D19",
+      "query": "site:barbour.com navy quilted jacket corduroy collar diamond quilt men",
+      "hit": true,
+      "lead": "Liddesdale",
+      "source": "https://www.barbour.com/row/liddesdale%C2%AE-quilted-jacket-MQU0001NY91.html",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D20",
+      "query": "site:timberland.com men's wheat nubuck boot padded brown collar six inch",
+      "hit": true,
+      "lead": "Premium 6-Inch",
+      "source": "https://www.timberland.com/en-us/p/men/footwear-10039/mens-timberland-premium-6-inch-waterproof-boot-TB110061713?size=095",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D21",
+      "query": "Lacoste men's white long sleeve button down oxford shirt green crocodile pocket",
+      "hit": true,
+      "lead": "Regular-Fit Oxford",
+      "source": "https://www.usc.co.uk/lacoste-regular-fit-cotton-oxford-shirt-551914",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D22",
+      "query": "Fred Perry navy track jacket white double stripe sleeve laurel wreath zip",
+      "hit": true,
+      "lead": "Taped Track Top",
+      "source": "https://www.mainlinemenswear.com/product/fred-perry-taped-track-top-jacket-navy/177906/",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D23",
+      "query": "Mango women's black double breasted blazer gold buttons structured",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D24",
+      "query": "COS women's striped navy white relaxed knit sweater high neck",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D25",
+      "query": "H&M men's dark green corduroy overshirt chest pockets button",
+      "hit": true,
+      "lead": "Oversized Cotton Corduroy Shirt",
+      "source": "https://www2.hm.com/en_us/productpage.1296200006.html",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D26",
+      "query": "Zara women's red midi dress satin halter neck open back",
+      "hit": true,
+      "lead": "Satin Halter Midi Dress",
+      "source": "https://www.zara.com/us/en/satin-halter-midi-dress-p07410399.html",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D27",
+      "query": "Massimo Dutti men's ecru linen trousers drawstring straight leg",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D28",
+      "query": "Dockers men's beige tapered chino stretch khaki",
+      "hit": true,
+      "lead": "Original Chino Relaxed Taper",
+      "source": "https://eu.dockers.com/collections/mens-original-chino-pants/products/original-chino-pants-relaxed-taper-fit-003j00003",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D29",
+      "query": "G-Star men's dark indigo slim jeans curved seam knee",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D30",
+      "query": "Dickies black short sleeve work shirt two chest pockets",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D31",
+      "query": "Coach brown signature canvas shoulder bag leather short strap brass turnlock flap",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D32",
+      "query": "Fossil men's brown leather bifold wallet contrast stitching logo corner",
+      "hit": true,
+      "lead": "Derrick Bifold",
+      "source": "https://www.zalando.es/fossil-derrick-monedero-brown-fs152f03w-o11.html",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D33",
+      "query": "Samsonite black laptop backpack red accents front zip padded 15.6 inch",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D34",
+      "query": "Herschel navy backpack brown straps white logo front pocket laptop sleeve",
+      "hit": true,
+      "lead": "Little America",
+      "source": "https://shop.herschel.eu/products/herschel-little-america-backpack",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D35",
+      "query": "Oakley black wraparound sunglasses rectangular polarized black lenses",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D36",
+      "query": "Birkenstock men's black leather closed toe clog one buckle cork footbed",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D37",
+      "query": "Clarks men's brown suede desert ankle boot crepe sole two eyelets",
+      "hit": true,
+      "lead": "Desert Boot",
+      "source": "https://www.clarks.com/en-us/desert-boot/26179170-p",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D38",
+      "query": "UGG women's chestnut short shearling boot platform sole",
+      "hit": true,
+      "lead": "Classic II Short Chestnut",
+      "source": "https://www.nordstromrack.com/s/ugg-classic-ii-genuine-shearling-lined-short-boot-women/4367020?color=001",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D39",
+      "query": "Hoka men's blue trail running shoe thick midsole Vibram outsole yellow accents",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D40",
+      "query": "Merrell men's olive green suede mesh hiking shoe low cut orange accent",
+      "hit": true,
+      "lead": "MOAB 3 GTX Olive",
+      "source": "https://www.zalando.ie/merrell-moab-3-gtx-hiking-shoes-olive-me141a0eg-n11.html",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D41",
+      "query": "site:rapha.cc men's burgundy cycling jersey short sleeve white arm band full zip",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D42",
+      "query": "site:castelli-cycling.com black men's cycling bib shorts red scorpion logo",
+      "hit": true,
+      "lead": "Entrata 2 Bibshort Black, logo color unverified",
+      "source": "https://www.castelli-cycling.com/HU/en/Men/Collection/Entrata-Collection/ENTRATA-2-BIBSHORT/p/4523003_010",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D43",
+      "query": "site:decathlon.es forro polar hombre azul oscuro media cremallera montaña quechua",
+      "hit": true,
+      "lead": "MH100 azul",
+      "source": "https://www.decathlon.es/es/p/forro-polar-de-montana-y-trekking-media-cremallera-hombre-quechua-mh100-azul/333884/c364c246m8670150?LGWCODE=1",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D44",
+      "query": "site:underarmour.com men's black compression long sleeve shirt white chest logo",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D45",
+      "query": "site:lululemon.com women's dark green high rise leggings side pockets 25 inch",
+      "hit": true,
+      "lead": "Align 25 Rainforest Green",
+      "source": "https://shop.lululemon.com/p/align-highrise-tight-25-pockets/fi7x6vhwdg?color=49106&locale=en_US",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D46",
+      "query": "site:gant.com men's red crew neck cotton cable knit sweater embroidered shield",
+      "hit": true,
+      "lead": "Classic Cable Knit Maple Fire",
+      "source": "https://gant.com/p/classic-cable-knit-sweater-maple-fire/8050601-853",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D47",
+      "query": "site:superdry.com men's orange hooded windbreaker black zips",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D48",
+      "query": "site:desigual.com women's multicolour floral long sleeve black midi dress",
+      "hit": true,
+      "lead": "Printed Midi Dress M.C. Lacroix",
+      "source": "https://www.desigual.com/en_IE/26WWVW312000.html",
+      "reason": "Compatible named lead; some details unverified"
+    },
+    {
+      "id": "D49",
+      "query": "site:leecooper.com men's light blue straight jeans five pockets",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    },
+    {
+      "id": "D50",
+      "query": "site:benetton.com women's yellow crew neck wool cardigan buttons",
+      "hit": false,
+      "lead": null,
+      "source": null,
+      "reason": "No compatible named lead in returned excerpts"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "kind": "prospective nonblind text discovery diagnostic only",
+  "candidate": "1.4.0",
+  "metric": "A returned search result names a commercial product of the supplied brand/category and main color (or compatible color family) plus at least one descriptive feature, with no explicit contradiction in that selected result. Missing details do not count as evidence. This measures a plausible lead only, not exact identity or image retrieval.",
+  "procedure": "Run all 30 queries in listed order in small batches; for any uncovered item retry separately once with shorter terms, alternate language or retailer route. Record all misses. Same-session, no gold labels or photos; no claimed leakage-free accuracy. More query opportunities and differing case difficulty confound comparison with development. No modifications after seeing results.",
+  "queries": [
+    {
+      "id": "V01",
+      "query": "Mizuno grey mesh running shoes silver wave logo blue accents cushioned road running"
+    },
+    {
+      "id": "V02",
+      "query": "Crocs lavender classic rubber clog ventilation holes heel strap"
+    },
+    {
+      "id": "V03",
+      "query": "Camper red leather ballerina flat elastic strap round toe"
+    },
+    {
+      "id": "V04",
+      "query": "Veja white leather low top black V side logo gum outsole"
+    },
+    {
+      "id": "V05",
+      "query": "Brooks navy running shoe white midsole pink accents women"
+    },
+    {
+      "id": "V06",
+      "query": "Ecco brown leather lace up spikeless golf shoe"
+    },
+    {
+      "id": "V07",
+      "query": "Teva black outdoor sandal three adjustable straps"
+    },
+    {
+      "id": "V08",
+      "query": "Keen beige hiking sandal closed protective toe bungee laces"
+    },
+    {
+      "id": "V09",
+      "query": "Sorel black winter boot faux fur cuff waterproof rubber shell"
+    },
+    {
+      "id": "V10",
+      "query": "Aigle dark green tall rubber wellington boot adjustable side strap"
+    },
+    {
+      "id": "V11",
+      "query": "LL Bean red black buffalo plaid flannel button shirt men"
+    },
+    {
+      "id": "V12",
+      "query": "J Crew navy white striped rugby shirt white collar men"
+    },
+    {
+      "id": "V13",
+      "query": "Lyle Scott mustard crew neck sweater embroidered golden eagle chest"
+    },
+    {
+      "id": "V14",
+      "query": "Scotch Soda beige linen drawstring shorts men"
+    },
+    {
+      "id": "V15",
+      "query": "Abercrombie black wide leg pleated tailored trousers women"
+    },
+    {
+      "id": "V16",
+      "query": "Lee women light blue high waist wide leg jeans"
+    },
+    {
+      "id": "V17",
+      "query": "Ganni leopard print midi dress puff sleeves"
+    },
+    {
+      "id": "V18",
+      "query": "Reiss camel wool wrap coat belt women"
+    },
+    {
+      "id": "V19",
+      "query": "Rains olive green hooded raincoat snap front"
+    },
+    {
+      "id": "V20",
+      "query": "Napapijri red hooded pullover anorak kangaroo pocket flag logo"
+    },
+    {
+      "id": "V21",
+      "query": "Jack Wolfskin blue softshell jacket stand collar men"
+    },
+    {
+      "id": "V22",
+      "query": "Mammut orange hooded climbing jacket black chest zipper"
+    },
+    {
+      "id": "V23",
+      "query": "Osprey black daypack 26 litre front stretch pocket"
+    },
+    {
+      "id": "V24",
+      "query": "Cabaia pink backpack interchangeable front pocket"
+    },
+    {
+      "id": "V25",
+      "query": "Tumi black nylon crossbody bag front zip pockets"
+    },
+    {
+      "id": "V26",
+      "query": "Michael Kors beige monogram tote brown handles zip top"
+    },
+    {
+      "id": "V27",
+      "query": "Seiko black dial stainless steel diver watch bracelet"
+    },
+    {
+      "id": "V28",
+      "query": "Kangol beige bucket hat embroidered kangaroo"
+    },
+    {
+      "id": "V29",
+      "query": "Falke dark grey ribbed wool socks"
+    },
+    {
+      "id": "V30",
+      "query": "Etnies black suede skate shoe gum outsole"
+    }
+  ]
+}
