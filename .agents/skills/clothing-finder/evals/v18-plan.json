@@ -1,0 +1,126 @@
+{
+  "version": "1.8.0",
+  "scope": "Fresh descriptions, not sealed labeled photographs; diagnostic only. Six cases each tops, bottoms/dresses, outerwear, footwear, accessories. One independent fast request per item, medium output, no reformulations, no extra searches. Same prior lead rubric. Development sample is exposed transport ablation, not full development retest. No claim of independent held-out accuracy.",
+  "validation": [
+    {
+      "id": "J01",
+      "query": "Lyle & Scott men's burgundy crew neck cotton jumper eagle chest logo"
+    },
+    {
+      "id": "J02",
+      "query": "COS women's ivory ribbed sleeveless square neck top"
+    },
+    {
+      "id": "J03",
+      "query": "Gant men's pale pink long sleeve oxford shirt button down"
+    },
+    {
+      "id": "J04",
+      "query": "Polo Ralph Lauren men's dark green quarter zip knit sweater pony chest"
+    },
+    {
+      "id": "J05",
+      "query": "Desigual women's black red floral short sleeve blouse"
+    },
+    {
+      "id": "J06",
+      "query": "Boden women's navy white striped long sleeve cotton top"
+    },
+    {
+      "id": "J07",
+      "query": "Carhartt WIP men's brown straight leg trousers double knee panels"
+    },
+    {
+      "id": "J08",
+      "query": "Mango women's olive high waist pleated wide leg trousers"
+    },
+    {
+      "id": "J09",
+      "query": "Levi's women's black high rise cropped bootcut jeans"
+    },
+    {
+      "id": "J10",
+      "query": "Zara women's cream satin midi skirt bias cut"
+    },
+    {
+      "id": "J11",
+      "query": "Whistles women's navy floral short sleeve midi dress"
+    },
+    {
+      "id": "J12",
+      "query": "Dockers men's navy slim stretch chino trousers"
+    },
+    {
+      "id": "J13",
+      "query": "Columbia women's purple hooded insulated jacket horizontal quilting"
+    },
+    {
+      "id": "J14",
+      "query": "Patagonia men's red fleece vest full zip contrast chest pocket"
+    },
+    {
+      "id": "J15",
+      "query": "Barbour women's olive waxed jacket corduroy collar belt"
+    },
+    {
+      "id": "J16",
+      "query": "Helly Hansen men's black hooded waterproof sailing jacket white chest logo"
+    },
+    {
+      "id": "J17",
+      "query": "Uniqlo women's beige long hooded down coat quilted"
+    },
+    {
+      "id": "J18",
+      "query": "Marmot men's blue hooded rain shell zip pockets"
+    },
+    {
+      "id": "J19",
+      "query": "Saucony men's grey green suede mesh retro sneakers"
+    },
+    {
+      "id": "J20",
+      "query": "Vans women's burgundy canvas high top white side stripe"
+    },
+    {
+      "id": "J21",
+      "query": "Puma men's white green leather court trainers perforated toe"
+    },
+    {
+      "id": "J22",
+      "query": "Clarks women's black leather lace up brogues perforated wingtip"
+    },
+    {
+      "id": "J23",
+      "query": "Salomon men's grey black trail shoes quicklace"
+    },
+    {
+      "id": "J24",
+      "query": "Birkenstock women's taupe suede two strap sandals cork footbed"
+    },
+    {
+      "id": "J25",
+      "query": "Herschel black backpack brown diamond patch front zip"
+    },
+    {
+      "id": "J26",
+      "query": "Secrid blue leather slim wallet metal card ejector"
+    },
+    {
+      "id": "J27",
+      "query": "Kipling purple nylon crossbody bag monkey charm"
+    },
+    {
+      "id": "J28",
+      "query": "Ray-Ban gold wire round sunglasses green lenses"
+    },
+    {
+      "id": "J29",
+      "query": "Fossil women's rose gold mesh strap round watch white dial"
+    },
+    {
+      "id": "J30",
+      "query": "Eastpak red waist bag zip pocket logo"
+    }
+  ]
+}
