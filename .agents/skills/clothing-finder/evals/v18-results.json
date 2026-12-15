@@ -1,0 +1,263 @@
+{
+  "version": "1.8.0",
+  "plan_commit": "0547063faced0cf617bc773ad74f6206d4ffc1cf",
+  "scope": "Manual single-session search lead diagnostic only; not exact identity or verified original imagery. One independent fast request per case, no retries. Preliminary J09 hit downgraded in final evidence audit. No test cases replaced.",
+  "development": {
+    "hits": 9,
+    "total": 10,
+    "scope": "Transport ablation on exposed deterministic every-fifth development sample, not a full 50-case retest"
+  },
+  "validation": {
+    "hits": 28,
+    "total": 30,
+    "rows": [
+      {
+        "id": "J01",
+        "query": "Lyle & Scott men's burgundy crew neck cotton jumper eagle chest logo",
+        "lead": "Lyle & Scott Cotton Merino Crew Neck Jumper burgundy",
+        "source": "https://www.lyleandscott.com/products/cotton-merino-crew-neck-jumper-burgundy",
+        "note": "Cotton blend; exact logo not independently checked.",
+        "hit": true
+      },
+      {
+        "id": "J02",
+        "query": "COS women's ivory ribbed sleeveless square neck top",
+        "lead": null,
+        "source": null,
+        "note": "No sufficiently compatible catalog-identified square-neck ivory ribbed sleeveless top in returned results.",
+        "hit": false
+      },
+      {
+        "id": "J03",
+        "query": "Gant men's pale pink long sleeve oxford shirt button down",
+        "lead": "Gant Oxford Light Pink GNT3000200 662",
+        "source": "https://www.mcelhinneys.com/products/gant-reg-oxford-shirt-gnt3000200-662",
+        "note": "Compatible Oxford lead.",
+        "hit": true
+      },
+      {
+        "id": "J04",
+        "query": "Polo Ralph Lauren men's dark green quarter zip knit sweater pony chest",
+        "lead": "Polo Ralph Lauren Cable-Knit Quarter-Zip Mockneck Cargo Green",
+        "source": "https://www.macys.com/shop/product/polo-ralph-lauren-mens-cable-knit-mockneck-quarter-zip-sweater?ID=26234364&swatchColor=Cargo+Green",
+        "note": "Compatible quarter-zip lead.",
+        "hit": true
+      },
+      {
+        "id": "J05",
+        "query": "Desigual women's black red floral short sleeve blouse",
+        "lead": "Desigual printed blouse 26WWBWX02000",
+        "source": "https://www.desigual.com/en_ES/26WWBWX02000.html",
+        "note": "Black printed blouse; exact red floral details unverified.",
+        "hit": true
+      },
+      {
+        "id": "J06",
+        "query": "Boden women's navy white striped long sleeve cotton top",
+        "lead": "Boden Breton WL937",
+        "source": "https://poshmark.com/listing/Boden-Womens-Navy-White-Striped-Long-Sleeve-Breton-Top-WL937-Cotton-Modal-Blend-6b0b0b3e09c3e367caa387c8",
+        "note": "Resale listing with reference; not original photograph.",
+        "hit": true
+      },
+      {
+        "id": "J07",
+        "query": "Carhartt WIP men's brown straight leg trousers double knee panels",
+        "lead": "Carhartt WIP Double Knee Pant Hamilton Brown",
+        "source": "https://www.carhartt-wip.com/p/double-knee-pant-hamilton-brown-stone-canvas-1514",
+        "note": "Compatible double-knee lead.",
+        "hit": true
+      },
+      {
+        "id": "J08",
+        "query": "Mango women's olive high waist pleated wide leg trousers",
+        "lead": "Mango wide leg trousers 87019066",
+        "source": "https://www.mangooutlet.com/bg/en/p/women/trousers/smart-trousers/wide-leg-trousers-with-belt/87019066/37/00",
+        "note": "Compatible wide-leg lead; exact details not verified.",
+        "hit": true
+      },
+      {
+        "id": "J09",
+        "query": "Levi's women's black high rise cropped bootcut jeans",
+        "lead": null,
+        "source": null,
+        "note": "Conservative final audit: bootcut leads did not retain adequate evidence for black cropped variant; count as failure rather than assume.",
+        "hit": false
+      },
+      {
+        "id": "J10",
+        "query": "Zara women's cream satin midi skirt bias cut",
+        "lead": "Zara 7968/963 satin slip skirt",
+        "source": "https://poshmark.com/listing/NWT-Zara-Satin-Slip-Midi-Skirt-Cream-Ivory-Bias-Cut-Elastic-Waist-Maxi-Skirt-S-6ad52a4f8487489fc02043e1",
+        "note": "Referenced resale lead; midi/maxi ambiguity.",
+        "hit": true
+      },
+      {
+        "id": "J11",
+        "query": "Whistles women's navy floral short sleeve midi dress",
+        "lead": "Whistles Shadow Floral Avery Midi Dress",
+        "source": "https://www.johnlewis.com/whistles-shadow-floral-avery-midi-dress-navy-multi/p114970699",
+        "note": "Compatible floral midi lead.",
+        "hit": true
+      },
+      {
+        "id": "J12",
+        "query": "Dockers men's navy slim stretch chino trousers",
+        "lead": "Dockers Original Chino Slim A48620001",
+        "source": "https://es.dockers.com/collections/dockers-products/products/mens-slim-fit-original-chino-pants-a48620001",
+        "note": "Compatible navy slim stretch lead.",
+        "hit": true
+      },
+      {
+        "id": "J13",
+        "query": "Columbia women's purple hooded insulated jacket horizontal quilting",
+        "lead": "Columbia Heavenly hooded insulated Shale Purple 1738151",
+        "source": "https://www.columbiasportswear.co.uk/p/womens-heavenly-hooded-insulated-jacket-1738151.html?dwvar_1738151_color=554",
+        "note": "Quilting orientation unverified.",
+        "hit": true
+      },
+      {
+        "id": "J14",
+        "query": "Patagonia men's red fleece vest full zip contrast chest pocket",
+        "lead": "Patagonia Synchilla red/navy fleece vest",
+        "source": "https://poshmark.com/listing/Patagonia-Synchilla-Fleece-Vest-Mens-Medium-Red-Navy-Blue-Full-Zip-6afc50d2e5e917cb07d8d3db",
+        "note": "Named resale lead.",
+        "hit": true
+      },
+      {
+        "id": "J15",
+        "query": "Barbour women's olive waxed jacket corduroy collar belt",
+        "lead": "Barbour Classic Beadnell olive",
+        "source": "https://www.smythscountrysports.co.uk/collections/ladies-barbour-coats-jackets/products/classic-beadnell-wax-jacket-in-olive",
+        "note": "Waxed collar lead; belt unverified.",
+        "hit": true
+      },
+      {
+        "id": "J16",
+        "query": "Helly Hansen men's black hooded waterproof sailing jacket white chest logo",
+        "lead": "Helly Hansen Crew Hooded Jacket 2.0 34443",
+        "source": "https://www.hellyhansen.com/en_global/crew-hooded-jacket-20-34443?color=290002",
+        "note": "Black hooded sailing lead; logo color unverified.",
+        "hit": true
+      },
+      {
+        "id": "J17",
+        "query": "Uniqlo women's beige long hooded down coat quilted",
+        "lead": "Uniqlo Ultra Light Down Hooded Coat 2021 beige",
+        "source": "https://www.uniqlo.com/us/en/products/E439709-000/00?colorDisplayCode=32&sizeDisplayCode=004",
+        "note": "Length and quilting unverified.",
+        "hit": true
+      },
+      {
+        "id": "J18",
+        "query": "Marmot men's blue hooded rain shell zip pockets",
+        "lead": "Marmot PreCip navy rain shell",
+        "source": "https://poshmark.com/listing/Marmot-PreCip-Mens-XL-Navy-Blue-Hooded-Rain-Jacket-Ripstop-Nylon-Shell-Zip-Up-6ad128afd78df1e93fd52284",
+        "note": "Named resale lead; pocket zip unverified.",
+        "hit": true
+      },
+      {
+        "id": "J19",
+        "query": "Saucony men's grey green suede mesh retro sneakers",
+        "lead": "Saucony Shadow Original dark grey/green",
+        "source": "https://clothbase.com/items/aed20766_saucony-men-s-shadow-original-sneakers-in-dark-grey-green_saucony",
+        "note": "Compatible suede/mesh lead.",
+        "hit": true
+      },
+      {
+        "id": "J20",
+        "query": "Vans women's burgundy canvas high top white side stripe",
+        "lead": "Vans Sk8-Hi burgundy/white",
+        "source": "https://poshmark.com/listing/VANS-Sk8Hi-High-Top-LaceUp-Canvas-Sneakers-BurgundyWhite-Solid-Womens-11-6aa896b72fc9f871b4f3a377",
+        "note": "Named resale lead.",
+        "hit": true
+      },
+      {
+        "id": "J21",
+        "query": "Puma men's white green leather court trainers perforated toe",
+        "lead": "Puma CA Pro Classic II white/green",
+        "source": "https://www.zalando.co.uk/puma-ca-pro-classic-ii-unisex-trainers-whitegreen-gables-pu115o0vm-a12.html",
+        "note": "Compatible court trainer lead.",
+        "hit": true
+      },
+      {
+        "id": "J22",
+        "query": "Clarks women's black leather lace up brogues perforated wingtip",
+        "lead": "Clarks Hamble Oak",
+        "source": "https://www.clarks.com/en-be/hamble-oak/20346713-p",
+        "note": "Compatible black brogue lead.",
+        "hit": true
+      },
+      {
+        "id": "J23",
+        "query": "Salomon men's grey black trail shoes quicklace",
+        "lead": "Salomon XA Pro 3D V9 black/grey",
+        "source": "https://scandinavianoutdoor.com/salomon/shoes/trail-running-footwear/xa-pro-3d-v9/?select-color=black-grey",
+        "note": "Compatible Quicklace lead.",
+        "hit": true
+      },
+      {
+        "id": "J24",
+        "query": "Birkenstock women's taupe suede two strap sandals cork footbed",
+        "lead": "Birkenstock Arizona suede taupe",
+        "source": "https://www.office.co.uk/view/product/office_catalog/7%2C101/1578588465",
+        "note": "Compatible two-strap sandal lead.",
+        "hit": true
+      },
+      {
+        "id": "J25",
+        "query": "Herschel black backpack brown diamond patch front zip",
+        "lead": "Herschel Heritage black/tan",
+        "source": "https://herschel.com/products/heritage-backpack",
+        "note": "Black color lead corroborated by retailer https://en.zalando.de/herschel-school-bag-black-h1553p003-q11.html; precise colorway not verified.",
+        "hit": true
+      },
+      {
+        "id": "J26",
+        "query": "Secrid blue leather slim wallet metal card ejector",
+        "lead": "Secrid Slimwallet Nile Blue",
+        "source": "https://secrid.com/es-es/slimwallet-nile-blue/",
+        "note": "Compatible wallet lead.",
+        "hit": true
+      },
+      {
+        "id": "J27",
+        "query": "Kipling purple nylon crossbody bag monkey charm",
+        "lead": "Kipling Keiko purple",
+        "source": "https://poshmark.com/listing/Kipling-Keiko-Purple-Crinkle-Nylon-Crossbody-Bag-w-Cindy-Monkey-Charm-Polka-Dot-6b1bb3027fd46a01dfb11536",
+        "note": "Named resale lead; pattern unspecified in query.",
+        "hit": true
+      },
+      {
+        "id": "J28",
+        "query": "Ray-Ban gold wire round sunglasses green lenses",
+        "lead": "Ray-Ban Round Metal RB3447 gold/green",
+        "source": "https://www.ray-ban.com/usa/sunglasses/RB3447%20unisex%201-round%20classic-gold/805289439899",
+        "note": "Compatible round wire-frame lead.",
+        "hit": true
+      },
+      {
+        "id": "J29",
+        "query": "Fossil women's rose gold mesh strap round watch white dial",
+        "lead": "Fossil Carlie ME3188",
+        "source": "https://www.tictacarea.com/en/fossil-watches/fossil-stainless-steel-mesh-me3188",
+        "note": "Round rose-gold case, white mother-of-pearl dial, mesh bracelet.",
+        "hit": true
+      },
+      {
+        "id": "J30",
+        "query": "Eastpak red waist bag zip pocket logo",
+        "lead": "Eastpak Springer sailor red",
+        "source": "https://en.zalando.de/eastpak-bum-bag-sailor-red-ea254h0xz-g11.html",
+        "note": "Named red zip waist bag; original catalog alternative https://eu.eastpak.com/en-de/collections/accessories/products/springer-ek0000741o9 (Scarlet Red, not necessarily same variant).",
+        "hit": true
+      }
+    ]
+  },
+  "limitations": [
+    "No sealed ground-truth labels or independent scorer; query descriptions are synthetic.",
+    "Different delivery budget (independent results vs pooled) confounds comparison across versions.",
+    "Some leads have unresolved variant features or resale provenance; do not score as exact matches or image verification.",
+    "No claim of true holdout-family isolation without verified model labels.",
+    "Do not use these exposed validation cases to tune a subsequent version and call them independent."
+  ]
+}
